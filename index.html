@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | Hair Salon</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Main Menu View -->
+    <div id="main-view" class="view active">
+        <header>
+            <h1>Menu</h1>
+            <p class="subtitle">HAIR SALON</p>
+        </header>
+
+        <main class="menu-container">
+            <!-- CUT -->
+            <section class="category">
+                <div class="category-header">
+                    <h2>CUT</h2>
+                    <span class="category-sub">カット</span>
+                </div>
+                <div class="menu-list">
+                    <div class="menu-card" data-id="cut-1">
+                        <div class="menu-info">
+                            <h3>カット</h3>
+                            <p class="price">¥6,600</p>
+                        </div>
+                        <p class="note">シャンプー・ブロー込</p>
+                    </div>
+                    <div class="menu-card" data-id="cut-2">
+                        <div class="menu-info">
+                            <h3>前髪カット</h3>
+                            <p class="price">¥1,000</p>
+                        </div>
+                        <p class="note">シャンプー・ブロー無し</p>
+                    </div>
+                    <div class="menu-card" data-id="cut-3">
+                        <div class="menu-info">
+                            <h3>眉毛カット</h3>
+                            <p class="price">¥1,000</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- COLOR -->
+            <section class="category">
+                <div class="category-header">
+                    <h2>COLOR</h2>
+                    <span class="category-sub">カラー</span>
+                </div>
+                <div class="menu-list">
+                    <div class="menu-card" data-id="color-1">
+                        <div class="menu-info">
+                            <h3>カラー単品</h3>
+                            <p class="price">¥7,000</p>
+                        </div>
+                        <p class="note">※肩より先まで染める方 +¥1,100</p>
+                    </div>
+                    <div class="menu-card" data-id="color-2">
+                        <div class="menu-info">
+                            <h3>カラーカット</h3>
+                            <p class="price">¥13,000</p>
+                        </div>
+                    </div>
+                    <div class="menu-card" data-id="color-3">
+                        <div class="menu-info">
+                            <h3>リタッチカラー単品</h3>
+                            <p class="price">¥4,500</p>
+                        </div>
+                    </div>
+                    <div class="menu-card" data-id="color-4">
+                        <div class="menu-info">
+                            <h3>リタッチカラーカット</h3>
+                            <p class="price">¥10,500</p>
+                        </div>
+                    </div>
+                    <div class="menu-card" data-id="color-5">
+                        <div class="menu-info">
+                            <h3>ブリーチ</h3>
+                            <p class="price">¥9,000</p>
+                        </div>
+                        <p class="note">※インナーカラーやハイライトなどのデザインカラーは要相談</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PERM -->
+            <section class="category">
+                <div class="category-header">
+                    <h2>PERM</h2>
+                    <span class="category-sub">パーマ</span>
+                </div>
+                <p class="category-desc">※パーマメニューは巻き方やデザインに関わらず均一料金<br>※パーマ単品NG</p>
+                <div class="menu-list">
+                    <div class="menu-card" data-id="perm-1">
+                        <div class="menu-info">
+                            <h3>パーマカット</h3>
+                            <p class="price">¥14,000</p>
+                        </div>
+                    </div>
+                    <div class="menu-card" data-id="perm-2">
+                        <div class="menu-info">
+                            <h3>部分パーマカット</h3>
+                            <p class="price">¥10,000</p>
+                        </div>
+                        <p class="note">※ロッド15本以内</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- STRAIGHT -->
+            <section class="category">
+                <div class="category-header">
+                    <h2>STRAIGHT</h2>
+                    <span class="category-sub">縮毛矯正</span>
+                </div>
+                <div class="menu-list">
+                    <div class="menu-card" data-id="straight-1">
+                        <div class="menu-info">
+                            <h3>縮毛矯正 単品</h3>
+                            <p class="price">¥12,000</p>
+                        </div>
+                    </div>
+                    <div class="menu-card" data-id="straight-2">
+                        <div class="menu-info">
+                            <h3>縮毛矯正カット</h3>
+                            <p class="price">¥18,000</p>
+                        </div>
+                    </div>
+                    <div class="menu-card" data-id="straight-3">
+                        <div class="menu-info">
+                            <h3>部分縮毛矯正 単品</h3>
+                            <p class="price">¥7,000</p>
+                        </div>
+                        <p class="note">※耳後ろの生え際より前側のみ</p>
+                    </div>
+                    <div class="menu-card" data-id="straight-4">
+                        <div class="menu-info">
+                            <h3>部分縮毛矯正カット</h3>
+                            <p class="price">¥10,000</p>
+                        </div>
+                        <p class="note">※耳後ろの生え際より前側のみ</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TREATMENT -->
+            <section class="category">
+                <div class="category-header">
+                    <h2>TREATMENT</h2>
+                    <span class="category-sub">トリートメント</span>
+                </div>
+                <div class="menu-list">
+                    <div class="menu-card" data-id="treatment-1">
+                        <div class="menu-info">
+                            <h3>トリートメント各種</h3>
+                            <p class="price">店舗標準価格</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Space for fixed bottom button -->
+            <div class="bottom-spacer"></div>
+        </main>
+    </div>
+
+    <!-- Detail View -->
+    <div id="detail-view" class="view">
+        <header class="detail-header">
+            <button id="back-btn" class="back-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="19" y1="12" x2="5" y2="12"></line>
+                    <polyline points="12 19 5 12 12 5"></polyline>
+                </svg>
+                メニューに戻る
+            </button>
+        </header>
+
+        <main class="detail-container">
+            <div class="detail-content">
+                <h2 id="detail-title">Menu Name</h2>
+                <p id="detail-price" class="detail-price">¥0</p>
+                <div class="divider"></div>
+                <div id="detail-note-container" class="detail-note-container">
+                    <h4>注意事項・備考</h4>
+                    <p id="detail-note" class="detail-note"></p>
+                </div>
+                <div class="detail-desc-container">
+                    <h4>メニュー内容</h4>
+                    <p id="detail-desc" class="detail-desc">Description goes here.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Fixed Bottom Button -->
+    <div class="fixed-bottom">
+        <a href="https://beauty.hotpepper.jp/slnH000358572/" target="_blank" rel="noopener noreferrer"
+            class="reservation-btn">
+            <span class="icon">📅</span> ホットペッパーで予約する
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

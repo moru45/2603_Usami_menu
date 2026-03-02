@@ -1,0 +1,292 @@
+:root {
+    --bg-color: #212121;
+    --card-bg: #303030;
+    --text-primary: #f5f5f5;
+    --text-secondary: #aaaaaa;
+    --accent-color: #d4af37; /* Gold */
+    --hover-bg: #3c3c3c;
+    --border-color: #444;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Zen Kaku Gothic New', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-primary);
+    line-height: 1.6;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* Views */
+.view {
+    display: none;
+    min-height: 100vh;
+    animation: fadeIn 0.3s ease;
+}
+
+.view.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 40px 20px 20px;
+    border-bottom: 1px solid var(--border-color);
+    position: relative;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    font-weight: 300;
+    letter-spacing: 0.1em;
+    color: var(--accent-color);
+}
+
+header .subtitle {
+    font-size: 0.8rem;
+    letter-spacing: 0.2em;
+    color: var(--text-secondary);
+    margin-top: 5px;
+}
+
+/* Main Container */
+.menu-container {
+    padding: 20px 15px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Categories */
+.category {
+    margin-bottom: 40px;
+}
+
+.category-header {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 15px;
+    border-left: 3px solid var(--accent-color);
+    padding-left: 10px;
+}
+
+.category-header h2 {
+    font-size: 1.5rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+}
+
+.category-header .category-sub {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.category-desc {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    margin-bottom: 15px;
+    padding-left: 13px;
+}
+
+/* Cards */
+.menu-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.menu-card {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    padding: 20px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.menu-card::after {
+    content: "›";
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.5rem;
+    color: var(--accent-color);
+    opacity: 0.7;
+}
+
+.menu-card:active {
+    transform: scale(0.98);
+    background-color: var(--hover-bg);
+}
+
+@media (hover: hover) {
+    .menu-card:hover {
+        background-color: var(--hover-bg);
+        transform: translateY(-2px);
+    }
+}
+
+.menu-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+    padding-right: 20px;
+}
+
+.menu-info h3 {
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.price {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--accent-color);
+}
+
+.note {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+/* Detail View */
+.detail-header {
+    text-align: left;
+    padding: 20px;
+    border-bottom: none;
+}
+
+.back-btn {
+    background: none;
+    border: none;
+    color: var(--text-primary);
+    font-family: inherit;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    padding: 10px 0;
+}
+
+.detail-container {
+    padding: 0 20px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.detail-content {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    padding: 30px 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    margin-top: 10px;
+}
+
+#detail-title {
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.detail-price {
+    font-size: 1.8rem;
+    text-align: center;
+    color: var(--accent-color);
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.divider {
+    height: 1px;
+    background-color: var(--border-color);
+    margin: 20px 0;
+}
+
+.detail-desc-container h4, .detail-note-container h4 {
+    font-size: 0.9rem;
+    color: var(--accent-color);
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.detail-desc, .detail-note {
+    font-size: 0.95rem;
+    color: var(--text-primary);
+    line-height: 1.8;
+}
+
+.detail-note-container {
+    margin-bottom: 20px;
+}
+
+/* Bottom Spacer */
+.bottom-spacer {
+    height: 100px;
+}
+
+/* Fixed Bottom Button */
+.fixed-bottom {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(to top, var(--bg-color) 70%, transparent);
+    padding: 15px 20px 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+.reservation-btn {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    background: linear-gradient(135deg, #dfb15b, #c5912a);
+    color: #fff;
+    text-align: center;
+    padding: 16px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+    transition: all 0.3s ease;
+}
+
+.reservation-btn .icon {
+    margin-right: 8px;
+    font-size: 1.2rem;
+}
+
+.reservation-btn:active {
+    transform: scale(0.95);
+    box-shadow: 0 2px 8px rgba(212, 175, 55, 0.4);
+}
+
+@media (hover: hover) {
+    .reservation-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(212, 175, 55, 0.6);
+        background: linear-gradient(135deg, #ebd193, #d7a641);
+    }
+}
